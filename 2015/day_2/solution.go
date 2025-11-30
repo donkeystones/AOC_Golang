@@ -27,7 +27,7 @@ func main() {
 		sumPartTwo += CalculateRibbon(m)
 	}
 
-	fmt.Printf("Part one: %v", sumPartOne)
+	fmt.Printf("Part one: %v\n", sumPartOne)
 	fmt.Printf("Part two: %v", sumPartTwo)
 
 }
