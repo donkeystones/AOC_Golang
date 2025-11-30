@@ -29,7 +29,7 @@ func main() {
 		log.Fatal(err)
 	}
 
-	fmt.Printf("sum: %v", sum)
+	fmt.Printf("part one: %v\n", sum)
 	fmt.Printf("part two: %v", partTwo)
 }
 
